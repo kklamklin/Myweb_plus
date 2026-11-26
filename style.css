@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+html{
+    scroll-behavior: smooth;
+}
+button{
+    background-color: none;
+}
+body{
+    font-family: "VT323", monospace;
+    font-style: normal;
+    font-size: 150%;
+}
+#navbar{
+    display: flex;
+    align-content: center;
+    justify-content: space-between;
+    background-color: darkgreen;
+    padding: 30px 20px;
+    position: sticky;
+    top: 0px;
+}
+
+a{
+    text-decoration: none;
+}
+.navbar_menu{
+    font-size: 35px;
+    padding: 5px 0px;
+    color: white;
+}
+.navbar_menu:hover{
+    color: black;
+    font-size: 40px;
+    padding: 0px 0px;
+}
+.navbar_menu:active{
+    color: gold;
+    font-size: 40px;
+    
+}
+.navbar_menu_svg{
+    height: 30px;
+    width: 30px;
+}
+
+.menu_bar_open{
+    height: 100vh;
+    width: 30vw;
+    float: left;
+    background-color: darkgreen;
+    filter: brightness(100%);
+    position: sticky;
+    left: 0px;
+    top: 100px;
+}
+
+#bg_1{
+    height: 100vh;
+    background-image: url(asset/pixel_world_bg.png.png);
+    background-repeat: no-repeat;
+    background-size: 100vw 100vh;
+    background-position: center ;
+
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+#wel_box{
+    align-items: center;
+    text-align: center;
+    background-color: hsl(100 97% 65% / 0.5);
+    padding: 50px;
+    border-radius: 10px;
+    animation-name: transilation;
+    animation-duration: 3s;
+    position: relative;
+}
+
+#wel_box:hover{
+    transform: scale(1.1);
+    transition: 200ms;
+}
+
+@keyframes transilation{
+    0%{top: 100px;}
+    100%{top: 0px;}
+}
+
+
+#wel_txt{
+    font-size: 220%;
+    text-shadow: 0px 0px 50px;
+}
+#main{
+    background-color: green;
+    padding: 30px;
+    padding-top: 50px;
+    color: white;
+}
+
+#article1{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: self-start;
+}
+#animation_box{
+    background-color: lightgreen;
+    margin: 30px;
+    height: 250px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.animation_box_chibi{
+    height: 100px;
+    opacity: 0.5;
+    justify-content: center;
+    align-content: center;
+}
+.animation_box_chibi:hover{
+    transform: scale(1.1);
+    opacity: 1;
+}
+
+.Picgroup{
+    display: flex;
+    justify-content: space-evenly;
+}
+.Picbox{
+    text-align: center;
+    opacity: 0.7;
+}
+.Picbox:hover{
+    opacity: 1;
+    transform: scale(1.1);
+}
+.Picframe{
+    width: 250px;
+    height: 250px;
+    border-radius: 20px;
+}
+.Picframe2{
+    padding-right: 50px;
+    width: 350px;
+    height: 250px;
+    border-radius: 20px;
+}
+.cer_container{
+    display: flex;
+}
+.textHighlight{
+    background-color: yellow;
+    color: black;
+}

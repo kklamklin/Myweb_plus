@@ -37,18 +37,26 @@ ran_word_out = [
 
 navbarMenu.addEventListener("click", ()=>{
     if (!is_click_menu_bar){
-        is_click_menu_bar = true
+        is_click_menu_bar = !is_click_menu_bar
     }
     else{
-        is_click_menu_bar = false
+        is_click_menu_bar = !is_click_menu_bar
     }
     console.log(is_click_menu_bar)
     let menu_bar = document.querySelector("#menu_bar")
     if (is_click_menu_bar){
         menu_bar.classList.add("menu_bar_open")
+        const Testing = document.createElement('h1');
+        Testing.textContent = "Testing"
+        Testing.classList.add("menu_testing_open")
+        menu_bar.appendChild(Testing)
     }
     else{
         menu_bar.classList.remove("menu_bar_open")
+        const testing = menu_bar.querySelector(".menu_testing_open")
+        if (testing) {
+            testing.remove();
+        }
     }
 }
 )       

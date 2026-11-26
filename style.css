@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
 
+/* all tag */
 html{
     scroll-behavior: smooth;
 }
@@ -11,33 +12,39 @@ body{
     font-style: normal;
     font-size: 150%;
 }
+a{
+    text-decoration: none;
+}
+
+/* navbar class */
 #navbar{
     display: flex;
     align-content: center;
     justify-content: space-between;
     background-color: darkgreen;
     padding: 30px 20px;
-    position: sticky;
+    position: fixed;
     top: 0px;
-}
-
-a{
-    text-decoration: none;
-}
-.navbar_menu{
-    font-size: 35px;
-    padding: 5px 0px;
-    color: white;
+    width: 100%;
+    z-index: 999;
+    transition: all 0.1s ease-in;
 }
 .navbar_menu:hover{
     color: black;
-    font-size: 40px;
+    font-size: 50px;
     padding: 0px 0px;
+    transition: all 0.1s ease-in;
 }
 .navbar_menu:active{
     color: gold;
-    font-size: 40px;
+    font-size: 50px;
+    transition: all 0.1s ease-in;
     
+}
+.navbar_menu{
+    font-size: 40px;
+    padding: 10px 0px;
+    color: white;
 }
 .navbar_menu_svg{
     height: 30px;
@@ -53,8 +60,15 @@ a{
     position: sticky;
     left: 0px;
     top: 100px;
+    z-index: 999;
+}
+.menu_testing_open{
+    color: white;
+    font-size: 40px;
+    margin: 10px 10px;
 }
 
+/* background */
 #bg_1{
     height: 100vh;
     background-image: url(asset/pixel_world_bg.png.png);
@@ -78,11 +92,13 @@ a{
     animation-name: transilation;
     animation-duration: 3s;
     position: relative;
+    transition: all 0.1s ease-in;
 }
 
 #wel_box:hover{
     transform: scale(1.1);
     transition: 200ms;
+    transition: all 0.1s ease-in;
 }
 
 @keyframes transilation{

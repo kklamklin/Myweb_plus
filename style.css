@@ -137,21 +137,28 @@ a{
 #animation_box{
     background-color: lightgreen;
     margin: 30px;
-    height: 250px;
+    padding-top: 20px;
+    height: auto;
     display: flex;
     justify-content: space-evenly;
     align-items: center;
 }
 
 .animation_box_chibi{
+    text-align: center;
+}
+.animation_box_chibi img{
     height: 100px;
-    opacity: 0.5;
-    justify-content: center;
-    align-content: center;
+    opacity: 0.5;      
 }
 .animation_box_chibi:hover{
     transform: scale(1.1);
+}
+.animation_box_chibi:hover img{
     opacity: 1;
+}
+.animation_box_chibi h5{
+    color: black;
 }
 
 .Picgroup{

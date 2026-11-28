@@ -110,22 +110,28 @@ a{
 }
 .me_box{
     position: relative;
-    margin-left: -50px;    
+    margin-left: -30px;    
     transition: margin 0.2s ease;
 }
 .me_box:hover{
     z-index: 1;  
     margin-right: 75px;
+    filter: brightness(1.3);
 }
+
 .article_img{
     zoom: 0.7;
     transition: transform 0.2s ease;
 }
 .me_box:hover .article_img{
-    transform: scale(1.2);
+    transform: scale(1.3);
 }
-#info{
-    margin: 0px 150px 0px 0px;
+#article_info{
+    margin: 0px 100px 0px 0px;
+    background-color: lightgreen;
+    padding: 25px 50px;
+    color: black;
+    align-self: center;
 }
 
 #article1{

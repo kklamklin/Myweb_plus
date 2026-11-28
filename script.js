@@ -40,7 +40,7 @@ ran_word_out = [
      
 
 wel_box.addEventListener("mouseenter",() => {
-    ++many_entering_count
+    many_entering_count++
     if (many_entering_count>3){
         wel_box_wel_txt.textContent = ran_word_in[Math.floor(Math.random()*ran_word_in.length)]
     }

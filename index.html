@@ -5,78 +5,81 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
     <link rel="stylesheet" href="./style.css">
-    <script src="./script.js" defer> 
-
-    </script>
+    <script src="./script.js" defer></script>
 </head>
 <body>
     <section id="navbar">
         <div style="flex: 1; display: flex; justify-content: space-evenly;">
-            <a class="navbar_menu" href="#wel_box" id="nav_menu_home">Home</a>
-            <a class="navbar_menu" href="#main" id="nav_menu_wat">What i am</a>
+            <a class="navbar_menu" href="#welcome_sec" id="nav_menu_home">Home</a>
+            <a class="navbar_menu" href="#article_sec" id="nav_menu_wat">What i am</a>
             <a class="navbar_menu" href="#skill" id="nav_menu_skill">Skill</a>
             <a class="navbar_menu" href="#cer" id="nav_menu_sum">certificate</a>
         </div>
-
-        </script>
     </section>
 
-    <section id="menu_bar">
-    </section>
-    
+    <div id="welcome_sec"></div>
     <a href="#main" >
-    <section id="bg_1">
-        <div id="wel_box">
-        <div id="wel_txt_all">
-        <h1 id="wel_txt">Welcome to my website</h1>
-        <p>learn about me, know me more</p>
-        <h4>click HERE!</h4>
+        <div id="bg_1">
+            <div id="wel_box">
+                <div id="wel_txt_all">
+                    <h1 id="wel_txt">Welcome to my website</h1>
+                    <p>learn about me, know me more</p>
+                    <h4>click HERE!</h4>
+                </div>
+                <div id="article_sec"></div>
+            </div>
         </div>
-        </div>
-    </section>
     </a>
-
+    <div id="skill_line"> </div>
     <section id="main">
-        <div id="article1" style="display: flex; justify-content: space-evenly;">
-        <img src="./asset/me.png.png" alt="me" style="padding: 0px 20px;">
-        <div>
-        <h3 id="article">Personal info</h3>
-        <p>Name: kod klamklin <br>
-        birth: 20 feb 2009 <br>
-        age/region: 17 yr/thai<br>
-        hobbies: Game devolopment <br></p>
-        <p>Email: kodgoup123456@gmail.com<br>
-        IG: kod_klamklin<br>
-        Fb: kod klamklin<br>
-        Tel: 083-524-2446<br>
-        Git: kodklamklin<br></p>
+        <div id="article1">
+            <div id="article_img_container">
+                <!-- repeat img tag me_1-me_4 -->
+                <div class="me_box"><img src="./asset/me/me_1_pixel.png" alt="me" class="article_img" id="me_1"></div>
+                <div class="me_box"><img src="./asset/me/me_2_pixel.png" alt="me" class="article_img" id="me_2"></div>
+                <div class="me_box"><img src="./asset/me/me_3_pixel.png" alt="me" class="article_img" id="me_3"></div>
+                <div class="me_box"><img src="./asset/me/me_4_pixel.png" alt="me" class="article_img" id="me_4"></div>
+            </div>
+            <div id="info">
+                <h3 id="article">Personal info</h3>
+                <div id="article_body">
+                    <p> Name: kod klamklin <br>
+                        birth: 20 feb 2009 <br>
+                        age/region: 17 yr/thai<br>
+                        hobbies: Game development <br></p>
+                    <p> Email: kodgoup123456@gmail.com<br>
+                        IG: kod_klamklin<br>
+                        Fb: kod klamklin<br>
+                        Tel: 083-524-2446<br>
+                        Git: kklamklin<br></p>
+                </div>
+            </div>
         </div>
-        </div>
-        <div id="skill" style="display: flex; justify-content: center;">
-        <h4>choose a state</h4></div>
-        <div id="animation_box">
-            <div id="animation_chibi_1" class="animation_box_chibi"> 
-                <img  src="./asset/chibi_toRight1.png.png" alt="R1" >
-                <h5>in process 1</h5>
-            </div>
-            <div id="animation_chibi_2" class="animation_box_chibi">
-                <img src="./asset/chibi_toRight2.png.png" alt="R2">
-                <h5>in process 2</h5>
-            </div>
-            <div id="animation_chibi_3" class="animation_box_chibi">
-                <img src="./asset/chibi_toRight1.png.png" alt="R1">
-                <h5>in process 3</h5>
-            </div>
-            <div id="animation_chibi_4" class="animation_box_chibi">
-                <img src="./asset/chibi_toRight2.png.png" alt="R2">
-                <h5>in process 4</h5>
-            </div>
-            <div id="animation_chibi_5" class="animation_box_chibi">
-                <img class="animation_box_chibi" src="./asset/at_goal.png" alt="goal">
-                <h5>Goal!!!</h5>
+        <h4 style="text-align: center;">choose a state</h4>
+            <div id="animation_box">
+                <div id="animation_chibi_1" class="animation_box_chibi"> 
+                    <img  src="./asset/chibi_toRight1.png" alt="R1" >
+                    <h5>in process 1</h5>
+                </div>
+                <div id="animation_chibi_2" class="animation_box_chibi">
+                    <img src="./asset/chibi_toRight2.png" alt="R2">
+                    <h5>in process 2</h5>
+                </div>
+                <div id="animation_chibi_3" class="animation_box_chibi">
+                    <img src="./asset/chibi_toRight1.png" alt="R1">
+                    <h5>in process 3</h5>
+                </div>
+                <div id="animation_chibi_4" class="animation_box_chibi">
+                    <img src="./asset/chibi_toRight2.png" alt="R2">
+                    <h5>in process 4</h5>
+                </div>
+                <div id="animation_chibi_5" class="animation_box_chibi">
+                    <img class="animation_box_chibi" src="./asset/at_goal.png" alt="goal">
+                    <h5>Goal!!!</h5>
             </div>
         </div>
         <br>
+
         <div style="text-align: center;">
             <h1>About me</h1>
             <p>We craft modern websites with clean code and responsive layouts. Our team builds fast, reliable digital tools tailored to your goals, helping your business grow online with confidence every single day.</p>
@@ -105,28 +108,32 @@
                     <h4>Lorem</h4>
                     <p id="cer1_txt">(Put mouse there to watch more)....</p>
                 </div>
-            </div><br>
+            </div>
+            <br>
             <div class="cer_container" id="cer2">
                 <img class="Picframe2" src="./asset/2.png" alt="2">
                 <div>
                     <h4>Lorem</h4>
                     <p id="cer2_txt">(Put mouse there to watch more)....</p>
                 </div>
-            </div><br>
+            </div>
+            <br>
             <div class="cer_container" id="cer3">
                 <img class="Picframe2" src="./asset/3.png" alt="3">
                 <div>
                     <h4>Lorem</h4>
                     <p id="cer3_txt">(Put mouse there to watch more)....</p>
                 </div>
-            </div> <br>
+            </div>
+            <br>
             <div class="cer_container" id="cer4">
                 <img class="Picframe2" src="./asset/4.png" alt="4">
                 <div>
                     <h4>Lorem</h4>
                     <p id="cer4_txt">(Put mouse there to watch more)....</p>
                 </div>
-            </div><br>
+            </div>
+            <br>
         </div>
         <div style="display: flex; justify-content: center; align-content: center; " >
     <a style="color: white;"  href="./page/page2.html">Go to another page</a></div>

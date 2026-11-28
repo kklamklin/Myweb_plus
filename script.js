@@ -3,15 +3,20 @@ const navbar = document.querySelector("#navbar")
 const wel_box = document.querySelector("#wel_box")
 const wel_box_wel_txt = document.querySelector("#wel_txt")
 const cerNone = "(Put mouse there to watch more)...."
+
 let cer1 = document.querySelector("#cer1")
 let cer2 = document.querySelector("#cer2")
 let cer3 = document.querySelector("#cer3")
 let cer4 = document.querySelector("#cer4")
+
 let cer1_txt = document.querySelector("#cer1_txt")
 let cer2_txt = document.querySelector("#cer2_txt")
 let cer3_txt = document.querySelector("#cer3_txt")
 let cer4_txt = document.querySelector("#cer4_txt")
+
 let is_click_menu_bar = false
+let many_entering_count = 0
+
 fetch("Data.json")
   .then((response) => {
     console.log(response); 
@@ -25,24 +30,41 @@ console.log("click!")
 ran_word_in = [
             "Yeah, just click me already",
             "JUST CLICK ALREADY!!!",
-            "BAKA!",]
+            "Wait for???"]
 
 ran_word_out = [
             "Hmphhh! I'm not like your either",
-            "Just click me BAKA!",
             "Huh! why are not click me",
             "just go away Hmph!",
             "GO AWAYYY!"]
      
 
 wel_box.addEventListener("mouseenter",() => {
-    wel_box_wel_txt.textContent = ran_word_in[Math.floor(Math.random()*ran_word_in.length)]
+    ++many_entering_count
+    if (many_entering_count>3){
+        wel_box_wel_txt.textContent = ran_word_in[Math.floor(Math.random()*ran_word_in.length)]
+    }
+    else{
+        wel_box_wel_txt.textContent = wel_box_wel_txt.textContent+"."
+    }
 })
 wel_box.addEventListener("mouseleave",() => {
-    wel_box_wel_txt.textContent = ran_word_out[Math.floor(Math.random()*ran_word_out.length)]
+    if (many_entering_count>3){
+        wel_box_wel_txt.textContent = ran_word_out[Math.floor(Math.random()*ran_word_out.length)]
+    }
 })
 wel_box.addEventListener("click",() => {
     wel_box_wel_txt.textContent = "yeppeeee!"
+})
+
+document.querySelectorAll(".me_box").forEach((box) => {
+    const img = box.querySelector("img")
+    box.addEventListener("mouseenter", () => {
+        img.src = `./asset/me/${img.id}.png`
+    })
+    box.addEventListener("mouseleave", () => {
+        img.src = `./asset/me/${img.id}_pixel.png`
+    })
 })
 
 cer1.addEventListener("mouseenter",() =>{

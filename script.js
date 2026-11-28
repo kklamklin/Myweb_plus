@@ -33,33 +33,7 @@ ran_word_out = [
             "Huh! why are not click me",
             "just go away Hmph!",
             "GO AWAYYY!"]
-
-
-navbarMenu.addEventListener("click", ()=>{
-    if (!is_click_menu_bar){
-        is_click_menu_bar = !is_click_menu_bar
-    }
-    else{
-        is_click_menu_bar = !is_click_menu_bar
-    }
-    console.log(is_click_menu_bar)
-    let menu_bar = document.querySelector("#menu_bar")
-    if (is_click_menu_bar){
-        menu_bar.classList.add("menu_bar_open")
-        const Testing = document.createElement('h1');
-        Testing.textContent = "Testing"
-        Testing.classList.add("menu_testing_open")
-        menu_bar.appendChild(Testing)
-    }
-    else{
-        menu_bar.classList.remove("menu_bar_open")
-        const testing = menu_bar.querySelector(".menu_testing_open")
-        if (testing) {
-            testing.remove();
-        }
-    }
-}
-)       
+     
 
 wel_box.addEventListener("mouseenter",() => {
     wel_box_wel_txt.textContent = ran_word_in[Math.floor(Math.random()*ran_word_in.length)]

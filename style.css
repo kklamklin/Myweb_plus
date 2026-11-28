@@ -46,27 +46,7 @@ a{
     padding: 10px 0px;
     color: white;
 }
-.navbar_menu_svg{
-    height: 30px;
-    width: 30px;
-}
 
-.menu_bar_open{
-    height: 100vh;
-    width: 30vw;
-    float: left;
-    background-color: darkgreen;
-    filter: brightness(100%);
-    position: sticky;
-    left: 0px;
-    top: 100px;
-    z-index: 999;
-}
-.menu_testing_open{
-    color: white;
-    font-size: 40px;
-    margin: 10px 10px;
-}
 
 /* background */
 #bg_1{

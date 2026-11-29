@@ -3,7 +3,8 @@ const navbar = document.querySelector("#navbar")
 const wel_box = document.querySelector("#wel_box")
 const wel_box_wel_txt = document.querySelector("#wel_txt")
 const pic_of_me = document.querySelector("#Pic_of_me")
-const cerNone = "(Put mouse there to watch more)...."
+const certificateContainer = document.querySelector(".certificate_container")
+const cerNone = "(Click there to watch more)...."
 let is_click_menu_bar = false
 let many_entering_count = 0
 
@@ -76,24 +77,31 @@ fetch("./Data_storage/Me.json")
 })// ./Data_storage/Me.json close
 
 fetch("./Data_storage/Data.json")
-  .then((response) => {
-    console.log(response); 
-    return response.text()})
-  .then((text) => {
-    const data = JSON.parse(text);
+  .then((response) => response.json())
+  .then((data) => {
+    data.forEach(({ name, main_pic_url }) => {
+        certificateContainer.insertAdjacentHTML("beforeend", `
+            <div class="cer_container">
+                <img class="Picframe2" src="${main_pic_url}" alt="${name}">
+                <div>
+                    <h4 class="cer_name">${name}</h4>
+                    <p>${cerNone}</p>
+                </div>
+            </div>
+            <br>`)
+    })
 
-    for (let i = 1; i <= 4; i++) {
-        const cer = document.querySelector(`#cer${i}`)
-        const cer_txt = document.querySelector(`#cer${i}_txt`)
-
+    document.querySelectorAll(".cer_container").forEach((cer, index) => {
+        const cerName = cer.querySelector(".cer_name")
         cer.addEventListener("mouseenter", () => {
-            cer_txt.textContent = data[`cer${i}`]
-            cer_txt.classList.add("textHighlight")
+            cerName.classList.add("textHighlight")
         })
         cer.addEventListener("mouseleave", () => {
-            cer_txt.textContent = cerNone
-            cer_txt.classList.remove("textHighlight")
+            cerName.classList.remove("textHighlight")
         })
-    }
-}); // ./Data_storage/Data.json close
+        cer.addEventListener("click", () => {
+            window.location.href = `./page/page2.html?id=${index}`
+        })
+    })
+  }) // ./Data_storage/Data.json close
 

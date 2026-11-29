@@ -1,6 +1,57 @@
-{
-    "cer1":"Design and create a load-bearing column by applying STEM principles under budget and resource constraints (paper, string, and cable ties).",
-    "cer2":"Go to open-House fair, Do a live workshop",
-    "cer3":"Go to open-House fair, Do a live workshop",
-    "cer4":"Go to open-House fair, Do a live workshop"
-}
+[
+  {
+    "name": "CE-next gen camp @KMITL",
+    "date": "14-18 November 2026",
+    "main_pic_url": "https://drive.google.com/thumbnail?id=1LphxFzzurObzOpr4LfjSyQDNqi2Hejhl&sz=w1000",
+    "des": "CE Next Gen #4 is an academic camp for high school students to experience the learning atmosphere of the Department of Computer Engineering at KMITL. It promotes various aspects of programming and is divided into two tracks: Website Development (Web) and Microcontroller programming (MCL).\nThe track I chose is Web. This track introduces and immerses participants in website development, covering fundamental knowledge of HTML, CSS, and JavaScript. It culminates in building a real web project within one day and presenting it to a panel of judges for awards.",
+    "pic": [
+      "https://drive.google.com/thumbnail?id=1iCkrQE77Wr6i-woz_W7NgOwz8iE_VK4P&sz=w1000",
+      "https://drive.google.com/thumbnail?id=1juxLOYOj90seNDjm39xzpepCiIrDjbjo&sz=w1000",
+      "https://drive.google.com/thumbnail?id=1P8DyKvgbHooDWxUe_ILgao6fcknAZGKG&sz=w1000"
+    ]
+  },
+  {
+    "name": "Power Energy Camp @KMITL",
+    "date": "20-22 November 2026",
+    "main_pic_url": "https://drive.google.com/thumbnail?id=1YA6A41liv32Wass7EPFBJngeaXItYZBo&sz=w1000",
+    "des": "PEC 5 (5th Power Energy Camp) is an intensive Electrical Engineering camp for high school students featuring hands-on lab experiences:\n- Electrical Lab: Studied DC-to-AC conversion (H-Bridge Inverter with MOSFETs) and three-phase power systems (Star-Delta connections).\n- Workshop: Reinforced knowledge through a quiz game and practiced soldering a Flyback Converter circuit to wirelessly light up an LED.\n- Lab Tour: Explored high-voltage insulator flashover tests (using Tesla and Marx Generators), Electrical Machines (Motors, Synchronous Generators, and Grid Synchronization), and Waveform Analysis using an Oscilloscope with Fast Fourier Transform (FFT).",
+    "pic": [
+      "https://drive.google.com/thumbnail?id=1fN00x9inLjyNEKmJZQehBof40OJ_K6QA&sz=w1000",
+      "https://drive.google.com/thumbnail?id=1JS9FmiKfJoPC3WOpclDSmKhxZmRnt1JT&sz=w1000",
+      "https://drive.google.com/thumbnail?id=1Zl7MDu6Q8ash9PsVVWTP4jOJ9JtCeb3I&sz=w1000"
+    ]
+  },
+  {
+    "name": "The 2nd High School Mini Pickup Truck Competition @TU",
+    "date": "9 September 2026",
+    "main_pic_url": "https://drive.google.com/thumbnail?id=1HjzaChf6LQoJyAnFw5aNoZtkpz-f8K5M&sz=w1000",
+    "des": "Participated in the 2nd High School Mini Pickup Truck Building Competition, organized by the Faculty of Engineering, Thammasat University (Pattaya Campus). Represented the school as part of the reserve team, competing against 56 teams from 23 schools across the Eastern region.\n\nCompetition Challenge:\n- Budget Management: Given a 500-THB budget to purchase materials and assemble a fully functional mini pickup truck.\n- Performance Test: Tested the vehicle's durability and capability by navigating various obstacles, such as steep slopes and rough terrain, while carrying different payloads.",
+    "pic": [
+      "https://drive.google.com/thumbnail?id=1odSnUqwZy6yiQ5mrwAOX9xUgCVoqUvot&sz=w1000",
+      "https://drive.google.com/thumbnail?id=1T2zqKWw-nCI6LCx68eStMvByD7bju1Xh&sz=w1000",
+      "https://drive.google.com/thumbnail?id=1nxl-3-FAW7S5xsNcB9lKwcHBpHLktfr6&sz=w1000"
+    ]
+  },
+  {
+    "name": "Engineering Skills Competition Bangpra Engineering Open House 2025 @RMUTTO",
+    "date": "3 December 2025",
+    "main_pic_url": "https://drive.google.com/thumbnail?id=1l518dhjueYposjjKoSSJRaFBSv4Nufth&sz=w1000",
+    "des": "Represented the school in an engineering competition: the STEM Paper Tower Building Competition, achieving 5th place out of 9 participating schools (Participation Award).\n\nKey Responsibilities & Strategy:\n- Design & Engineering: Designed and constructed a load-bearing paper tower applying STEM principles under strict budget and resource constraints.\n- Risk Assessment: Maximized the weight capacity to achieve the highest score while strategically evaluating structural limits to prevent the tower from collapsing, which would result in point penalties and disqualification.",
+    "pic": [
+      "https://drive.google.com/thumbnail?id=1bbj6DIK8zxEUpdNB7W1PM2f7OtY_PeXU&sz=w1000",
+      "https://drive.google.com/thumbnail?id=1_MIH-lwcGaY_G4WZCsc6kfxfb1Q3cY2K&sz=w1000",
+      "https://drive.google.com/thumbnail?id=1DFMbV-UtiiNQ9SMhobDJmxhLWALms7Gv&sz=w1000"
+    ]
+  },
+  {
+    "name": "K-Engineering World Tour and Workshop @KMITL",
+    "date": "3 August 2025",
+    "main_pic_url": "https://drive.google.com/thumbnail?id=1JMx2BC1jRDTYxMHBrhdtSUqRCyzfY6vw&sz=w1000",
+    "des": "Participated in the 'Fun with IoT and Electronic Sensors' workshop, organized by the Department of IoT and Information Engineering during the K-Engineering World Tour and Competency Challenge Open House.\n\nKey Activities:\n- Fundamentals & Hands-on Practice: Gained an overview of the Internet of Things (IoT) and practiced building circuits using electronic sensors integrated with a microcontroller board.\n- Lab Tour & Networking: Toured the department's laboratories and exchanged insights on academic life and career paths with faculty members and senior students.",
+    "pic": [
+      "https://drive.google.com/thumbnail?id=1rtbs9RGtd8HzvJHIpMgSGZhN43PMAV0j&sz=w1000",
+      "https://drive.google.com/thumbnail?id=1Tc-45AchVopK8uj8OVOIraHtq5FYuswv&sz=w1000",
+      "https://drive.google.com/thumbnail?id=1RWECAqxAyE-bBwmoOuFo5cudznWmpP9i&sz=w1000"
+    ]
+  }
+]

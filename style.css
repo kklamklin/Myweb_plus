@@ -202,14 +202,16 @@ a{
     object-position: center;
 }
 .Picframe2{
-    padding-right: 50px;
+    margin-right: 50px;
     width: 350px;
     height: 250px;
     border-radius: 20px;
+    object-fit: cover;
+    flex-shrink: 0; 
 }
-
 .cer_container{
     display: flex;
+    cursor: pointer;
 }
 .textHighlight{
     background-color: yellow;

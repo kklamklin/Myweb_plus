@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test ลิงก์รูป</title>
+<style>
+  body { font-family: sans-serif; background: #f2f4f7; margin: 0; padding: 16px; }
+  main { max-width: 900px; margin: auto; }
+  .card { background: #fff; border-radius: 10px; padding: 16px; margin-bottom: 24px; box-shadow: 0 2px 8px #0002; }
+  .des { white-space: pre-line; line-height: 1.5; }
+  figure { margin: 0; min-width: 0; }
+  img { display: block; width: 100%; background: #ddd; border-radius: 6px; }
+  .cert img { height: auto; min-height: 60px; }
+  .pics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .pics img { aspect-ratio: 4 / 3; object-fit: cover; }
+  figcaption { font-size: 13px; margin: 4px 0 12px; }
+  .ok { color: green; }
+  .bad { color: red; }
+</style>
+</head>
+<body>
+<main>
+  <h2 id="summary">กำลังโหลดรูป...</h2>
+  <div id="list"></div>
+</main>
+
+<script>
+const data = [
+  {
+    "name": "CE-next gen camp @KMITL",
+    "date": "14-18 November 2026",
+    "main_pic_url": "https://drive.google.com/file/d/1LphxFzzurObzOpr4LfjSyQDNqi2Hejhl/view?usp=drive_link",
+    "des": "CE Next Gen #4 is an academic camp for high school students to experience the learning atmosphere of the Department of Computer Engineering at KMITL. It promotes various aspects of programming and is divided into two tracks: Website Development (Web) and Microcontroller programming (MCL).\nThe track I chose is Web. This track introduces and immerses participants in website development, covering fundamental knowledge of HTML, CSS, and JavaScript. It culminates in building a real web project within one day and presenting it to a panel of judges for awards.",
+    "pic": [
+      "https://drive.google.com/file/d/1iCkrQE77Wr6i-woz_W7NgOwz8iE_VK4P/view?usp=drive_link",
+      "https://drive.google.com/file/d/1juxLOYOj90seNDjm39xzpepCiIrDjbjo/view?usp=drive_link",
+      "https://drive.google.com/file/d/1P8DyKvgbHooDWxUe_ILgao6fcknAZGKG/view?usp=drive_link"
+    ]
+  },
+  {
+    "name": "Power Energy Camp @KMITL",
+    "date": "20-22 November 2026",
+    "main_pic_url": "https://drive.google.com/file/d/1YA6A41liv32Wass7EPFBJngeaXItYZBo/view?usp=drive_link",
+    "des": "PEC 5 (5th Power Energy Camp) is an intensive Electrical Engineering camp for high school students featuring hands-on lab experiences:\n- Electrical Lab: Studied DC-to-AC conversion (H-Bridge Inverter with MOSFETs) and three-phase power systems (Star-Delta connections).\n- Workshop: Reinforced knowledge through a quiz game and practiced soldering a Flyback Converter circuit to wirelessly light up an LED.\n- Lab Tour: Explored high-voltage insulator flashover tests (using Tesla and Marx Generators), Electrical Machines (Motors, Synchronous Generators, and Grid Synchronization), and Waveform Analysis using an Oscilloscope with Fast Fourier Transform (FFT).",
+    "pic": [
+      "https://drive.google.com/file/d/1fN00x9inLjyNEKmJZQehBof40OJ_K6QA/view?usp=drive_link",
+      "https://drive.google.com/file/d/1JS9FmiKfJoPC3WOpclDSmKhxZmRnt1JT/view?usp=drive_link",
+      "https://drive.google.com/file/d/1Zl7MDu6Q8ash9PsVVWTP4jOJ9JtCeb3I/view?usp=drive_link"
+    ]
+  },
+  {
+    "name": "The 2nd High School Mini Pickup Truck Competition @TU",
+    "date": "9 September 2026",
+    "main_pic_url": "https://drive.google.com/file/d/1HjzaChf6LQoJyAnFw5aNoZtkpz-f8K5M/view?usp=drive_link",
+    "des": "Participated in the 2nd High School Mini Pickup Truck Building Competition, organized by the Faculty of Engineering, Thammasat University (Pattaya Campus). Represented the school as part of the reserve team, competing against 56 teams from 23 schools across the Eastern region.\n\nCompetition Challenge:\n- Budget Management: Given a 500-THB budget to purchase materials and assemble a fully functional mini pickup truck.\n- Performance Test: Tested the vehicle's durability and capability by navigating various obstacles, such as steep slopes and rough terrain, while carrying different payloads.",
+    "pic": [
+      "https://drive.google.com/file/d/1odSnUqwZy6yiQ5mrwAOX9xUgCVoqUvot/view?usp=drive_link",
+      "https://drive.google.com/file/d/1T2zqKWw-nCI6LCx68eStMvByD7bju1Xh/view?usp=drive_link",
+      "https://drive.google.com/file/d/1nxl-3-FAW7S5xsNcB9lKwcHBpHLktfr6/view?usp=drive_link"
+    ]
+  },
+  {
+    "name": "Engineering Skills Competition Bangpra Engineering Open House 2025 @RMUTTO",
+    "date": "3 December 2025",
+    "main_pic_url": "https://drive.google.com/file/d/1l518dhjueYposjjKoSSJRaFBSv4Nufth/view?usp=drive_link",
+    "des": "Represented the school in an engineering competition: the STEM Paper Tower Building Competition, achieving 5th place out of 9 participating schools (Participation Award).\n\nKey Responsibilities & Strategy:\n- Design & Engineering: Designed and constructed a load-bearing paper tower applying STEM principles under strict budget and resource constraints.\n- Risk Assessment: Maximized the weight capacity to achieve the highest score while strategically evaluating structural limits to prevent the tower from collapsing, which would result in point penalties and disqualification.",
+    "pic": [
+      "https://drive.google.com/file/d/1bbj6DIK8zxEUpdNB7W1PM2f7OtY_PeXU/view?usp=drive_link",
+      "https://drive.google.com/file/d/1_MIH-lwcGaY_G4WZCsc6kfxfb1Q3cY2K/view?usp=drive_link",
+      "https://drive.google.com/file/d/1DFMbV-UtiiNQ9SMhobDJmxhLWALms7Gv/view?usp=drive_link"
+    ]
+  },
+  {
+    "name": "K-Engineering World Tour and Workshop @KMITL",
+    "date": "3 August 2025",
+    "main_pic_url": "https://drive.google.com/file/d/1JMx2BC1jRDTYxMHBrhdtSUqRCyzfY6vw/view?usp=drive_link",
+    "des": "Participated in the 'Fun with IoT and Electronic Sensors' workshop, organized by the Department of IoT and Information Engineering during the K-Engineering World Tour and Competency Challenge Open House.\n\nKey Activities:\n- Fundamentals & Hands-on Practice: Gained an overview of the Internet of Things (IoT) and practiced building circuits using electronic sensors integrated with a microcontroller board.\n- Lab Tour & Networking: Toured the department's laboratories and exchanged insights on academic life and career paths with faculty members and senior students.",
+    "pic": [
+      "https://drive.google.com/file/d/1rtbs9RGtd8HzvJHIpMgSGZhN43PMAV0j/view?usp=drive_link",
+      "https://drive.google.com/file/d/1Tc-45AchVopK8uj8OVOIraHtq5FYuswv/view?usp=drive_link",
+      "https://drive.google.com/file/d/1RWECAqxAyE-bBwmoOuFo5cudznWmpP9i/view?usp=drive_link"
+    ]
+  }
+];
+
+function driveImg(link, width) {
+  const m = link.match(/\/d\/([\w-]+)/) || link.match(/[?&]id=([\w-]+)/);
+  return m ? `https://drive.google.com/thumbnail?id=${m[1]}&sz=w${width}` : link;
+}
+
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text) e.textContent = text;
+  return e;
+}
+
+let total = 0, ok = 0, bad = 0;
+
+function updateSummary() {
+  document.getElementById("summary").textContent =
+    `ทั้งหมด ${total} รูป | ขึ้น ${ok} | ไม่ขึ้น ${bad}`;
+}
+
+function picture(link, label, width) {
+  total++;
+  const fig = el("figure");
+  const img = el("img");
+  img.alt = label;
+  img.referrerPolicy = "no-referrer";
+
+  const cap = el("figcaption");
+  const status = el("span", "", "กำลังโหลด... ");
+  const a = el("a", "", "เปิดลิงก์เดิม");
+  a.href = link;
+  a.target = "_blank";
+  cap.append(`${label}: `, status, a);
+
+  img.onload = () => { ok++; status.className = "ok"; status.textContent = "✔ ขึ้น "; updateSummary(); };
+  img.onerror = () => { bad++; status.className = "bad"; status.textContent = "✘ ไม่ขึ้น "; updateSummary(); };
+  img.src = driveImg(link, width);
+
+  fig.append(img, cap);
+  return fig;
+}
+
+data.forEach(item => {
+  const card = el("section", "card");
+  card.append(el("h3", "", item.name), el("small", "", item.date), el("p", "des", item.des));
+
+  const cert = picture(item.main_pic_url, "เกียรติบัตร", 1600);
+  cert.className = "cert";
+
+  const pics = el("div", "pics");
+  item.pic.forEach((p, i) => pics.appendChild(picture(p, `รูป ${i + 1}`, 800)));
+
+  card.append(cert, pics);
+  document.getElementById("list").appendChild(card);
+});
+
+updateSummary();
+</script>
+</body>
+</html>

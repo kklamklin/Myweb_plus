@@ -3,6 +3,10 @@
 /* all tag */
 html{
     scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+html #nav_menu_sum{
+    scroll-padding-top: 120px;
 }
 button{
     background-color: none;
@@ -11,6 +15,7 @@ body{
     font-family: "VT323", monospace;
     font-style: normal;
     font-size: 150%;
+    margin: 0;
 }
 a{
     text-decoration: none;
@@ -176,7 +181,8 @@ a{
     border-radius: 20px;
     overflow-x: auto;           
     overflow-y: hidden; 
-    scroll-behavior: smooth;         
+    scroll-behavior: smooth;   
+    margin: 0px 30px;      
 }
 .Picbox h4{
     color: black !important;

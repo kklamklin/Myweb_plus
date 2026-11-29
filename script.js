@@ -70,7 +70,7 @@ fetch("./Data_storage/Me.json")
             </div>`
         pic_of_me.addEventListener("wheel", (event) => {
             event.preventDefault()                  // ไม่ให้เลื่อนขึ้นลง
-            pic_of_me.scrollLeft += event.deltaY**1.25    // เลื่อนกล่องรูปไปซ้ายขวา
+            pic_of_me.scrollLeft += event.deltaY*4    // เลื่อนกล่องรูปไปซ้ายขวา
             }, { passive: false })
     })
 })// ./Data_storage/Me.json close

@@ -5,9 +5,7 @@ html{
     scroll-behavior: smooth;
     scroll-padding-top: 100px;
 }
-html #nav_menu_sum{
-    scroll-padding-top: 120px;
-}
+
 button{
     background-color: none;
 }
@@ -39,20 +37,13 @@ a{
     padding: 10px 0px;
     color: white;
 }
-.navbar_menu:hover{
+.navbar_menu:hover,
+.navbar_menu.active{
     color: black;
     font-size: 50px;
     padding: 0px 0px;
     transition: all 0.1s ease-in;
 }
-.navbar_menu:active{
-    color: gold;
-    font-size: 50px;
-    transition: all 0.1s ease-in;
-    
-}
-
-
 
 /* background */
 #bg_1{

@@ -169,20 +169,31 @@ a{
 
 .Picgroup{
     display: flex;
-    justify-content: space-evenly;
+    justify-content: flex-start; 
+    gap: 100px;
+    background-color: lightgreen;
+    padding: 40px 50px;        
+    border-radius: 20px;
+    overflow-x: auto;           
+    overflow-y: hidden; 
+    scroll-behavior: smooth;         
+}
+.Picbox h4{
+    color: black !important;
 }
 .Picbox{
     text-align: center;
-    opacity: 0.7;
+    flex-shrink: 0;   
 }
 .Picbox:hover{
-    opacity: 1;
     transform: scale(1.1);
 }
 .Picframe{
     width: 250px;
     height: 250px;
     border-radius: 20px;
+    object-fit: cover;    
+    object-position: center;
 }
 .Picframe2{
     padding-right: 50px;
@@ -190,6 +201,7 @@ a{
     height: 250px;
     border-radius: 20px;
 }
+
 .cer_container{
     display: flex;
 }

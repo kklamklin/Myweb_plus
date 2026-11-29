@@ -2,30 +2,10 @@ const navbarMenu = document.querySelector("#navbar_menu_svg")
 const navbar = document.querySelector("#navbar")
 const wel_box = document.querySelector("#wel_box")
 const wel_box_wel_txt = document.querySelector("#wel_txt")
+const pic_of_me = document.querySelector("#Pic_of_me")
 const cerNone = "(Put mouse there to watch more)...."
-
-let cer1 = document.querySelector("#cer1")
-let cer2 = document.querySelector("#cer2")
-let cer3 = document.querySelector("#cer3")
-let cer4 = document.querySelector("#cer4")
-
-let cer1_txt = document.querySelector("#cer1_txt")
-let cer2_txt = document.querySelector("#cer2_txt")
-let cer3_txt = document.querySelector("#cer3_txt")
-let cer4_txt = document.querySelector("#cer4_txt")
-
 let is_click_menu_bar = false
 let many_entering_count = 0
-
-fetch("Data.json")
-  .then((response) => {
-    console.log(response); 
-    return response.text()})
-  .then((text) => {
-    const data = JSON.parse(text);
-
-
-console.log("click!")
 
 ran_word_in = [
             "Yeah, just click me already",
@@ -33,11 +13,11 @@ ran_word_in = [
             "Wait for???"]
 
 ran_word_out = [
-            "Hmphhh! I'm not like your either",
+            "Hmphhh! click already",
             "Huh! why are not click me",
             "just go away Hmph!",
             "GO AWAYYY!"]
-     
+
 
 wel_box.addEventListener("mouseenter",() => {
     many_entering_count++
@@ -67,40 +47,53 @@ document.querySelectorAll(".me_box").forEach((box) => {
     })
 })
 
-cer1.addEventListener("mouseenter",() =>{
-    cer1_txt.textContent = data.cer1
-    cer1_txt.classList.add("textHighlight")
-})
-cer1.addEventListener("mouseleave",() =>{
-    cer1_txt.textContent = cerNone
-    cer1_txt.classList.remove("textHighlight")
-});
+for (let i = 1; i <= 5; i++) {
+    const chibi_image = document.querySelector(`#chibi_image${i}`)
+    const animation_chibi = document.querySelector(`#animation_chibi_${i}`)
+    animation_chibi.addEventListener("mouseenter", () => {
+        chibi_image.src = chibi_image.src.replace(".png", ".gif")
+    })
+    animation_chibi.addEventListener("mouseleave", () => {
+        chibi_image.src = chibi_image.src.replace(".gif", ".png")
+    })
+}
 
-cer2.addEventListener("mouseenter",() =>{
-    cer2_txt.textContent = data.cer2
-    cer2_txt.classList.add("textHighlight")
-})
-cer2.addEventListener("mouseleave",() =>{
-    cer2_txt.textContent = cerNone
-    cer2_txt.classList.remove("textHighlight")
-});
+fetch("./Data_storage/Me.json")
+  .then((response) => response.json())
+  .then((photos) => {
 
-cer3.addEventListener("mouseenter",() =>{
-    cer3_txt.textContent = data.cer3
-    cer3_txt.classList.add("textHighlight")
-})
-cer3.addEventListener("mouseleave",() =>{
-    cer3_txt.textContent = cerNone
-    cer3_txt.classList.remove("textHighlight")
-});
+    photos.forEach(({ des, url }) => {
+        pic_of_me.innerHTML += `
+            <div class="Picbox">
+                <img class="Picframe" src="${url}" alt="${des}">
+                <h4>${des}</h4>
+            </div>`
+        pic_of_me.addEventListener("wheel", (event) => {
+            event.preventDefault()                  // ไม่ให้เลื่อนขึ้นลง
+            pic_of_me.scrollLeft += event.deltaY**1.25    // เลื่อนกล่องรูปไปซ้ายขวา
+            }, { passive: false })
+    })
+})// ./Data_storage/Me.json close
 
-cer4.addEventListener("mouseenter",() =>{
-    cer4_txt.textContent = data.cer4
-    cer4_txt.classList.add("textHighlight")
-})
-cer4.addEventListener("mouseleave",() =>{
-    cer4_txt.textContent = cerNone
-    cer4_txt.classList.remove("textHighlight")
-});
+fetch("./Data_storage/Data.json")
+  .then((response) => {
+    console.log(response); 
+    return response.text()})
+  .then((text) => {
+    const data = JSON.parse(text);
 
-});
+    for (let i = 1; i <= 4; i++) {
+        const cer = document.querySelector(`#cer${i}`)
+        const cer_txt = document.querySelector(`#cer${i}_txt`)
+
+        cer.addEventListener("mouseenter", () => {
+            cer_txt.textContent = data[`cer${i}`]
+            cer_txt.classList.add("textHighlight")
+        })
+        cer.addEventListener("mouseleave", () => {
+            cer_txt.textContent = cerNone
+            cer_txt.classList.remove("textHighlight")
+        })
+    }
+}); // ./Data_storage/Data.json close
+

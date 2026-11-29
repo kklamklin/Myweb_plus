@@ -73,52 +73,55 @@
             background-color: yellow;
             color: black;
         }
+        .detail_top{
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
     </style>
 </head>
 <body>
     <a href="../index.html#certificate_line" id="back_a">&lt; back</a>
     <div id="detail"></div>
-
     <script>
         const detail = document.querySelector("#detail")
         const id = new URLSearchParams(window.location.search).get("id")
         const cerNone = "(Click there to watch more)...."
         fetch("../Data_storage/Data.json")
-  .then((response) => response.json())
-  .then((data) => {const item = data[id]
+            .then((response) => response.json())
+            .then((data) => {const item = data[id]
+            // if found nothing
+            if (!item) {
+                const list = data.map(({ name, main_pic_url }, index) => `
+                    <a class="cer_container" href="page2.html?id=${index}">
+                        <img class="Picframe2" src="${main_pic_url}" alt="${name}">
+                        <div>
+                            <h4 class="cer_name">${name}</h4>
+                            <p>${cerNone}</p>
+                        </div>
+                    </a>`).join("")
 
-    // if found nothing
-    if (!item) {
-        const list = data.map(({ name, main_pic_url }, index) => `
-            <a class="cer_container" href="page2.html?id=${index}">
-                <img class="Picframe2" src="${main_pic_url}" alt="${name}">
-                <div>
-                    <h4 class="cer_name">${name}</h4>
-                    <p>${cerNone}</p>
+                detail.innerHTML = `<h1 style="text-align: center;">Certificates</h1>${list}`
+                return
+            }
+
+            // if found data
+            const { name, date, main_pic_url, des, pic } = item
+            document.title = name
+
+            detail.innerHTML = `
+                <div class="detail_top">
+                    <img class="main_pic" src="${main_pic_url}" alt="${name}">
+                    <div class="detail_info">
+                        <h1>${name}</h1>
+                        <p>${date}</p>
+                        <p class="des">${des}</p>
+                    </div>
                 </div>
-            </a>`).join("")
-
-        detail.innerHTML = `<h1 style="text-align: center;">Certificates</h1>${list}`
-        return
-    }
-
-    // if found data
-    const { name, date, main_pic_url, des, pic } = item
-    document.title = name
-
-    detail.innerHTML = `
-        <div class="detail_top" style="align-items: center;">
-            <img class="main_pic" src="${main_pic_url}" alt="${name}">
-            <div class="detail_info">
-                <h1>${name}</h1>
-                <p>${date}</p>
-                <p class="des">${des}</p>
-            </div>
-        </div>
-        <div class="detail_pics">
-            ${pic.map((url) => `<img src="${url}" alt="${name}">`).join("")}
-        </div>`
-    })
+                <div class="detail_pics">
+                    ${pic.map((url) => `<img src="${url}" alt="${name}">`).join("")}
+                </div>`
+            })
     </script>
 </body>
 </html>
